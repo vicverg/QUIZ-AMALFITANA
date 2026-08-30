@@ -1,0 +1,6 @@
+{
+  "name": "Lipo Amalfitana - Quiz Metabólico",
+  "description": "Quiz interativo de alta conversão para diagnóstico de cortisol e ativação metabólica com o protocolo Lipo Amalfitana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
